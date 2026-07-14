@@ -1,0 +1,149 @@
+{
+	"info": {
+		"name": "Employee Management",
+		"_postman_id": "12345",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Add Employee",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"John\",\n  \"department\": \"IT\",\n  \"salary\": 70000\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees"
+					]
+				}
+			}
+		},
+		{
+			"name": "Get All Employees",
+			"request": {
+				"method": "GET",
+				"url": {
+					"raw": "http://localhost:8080/employees",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees"
+					]
+				}
+			}
+		},
+		{
+			"name": "Get Employee By Id",
+			"request": {
+				"method": "GET",
+				"url": {
+					"raw": "http://localhost:8080/employees/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"1"
+					]
+				}
+			}
+		},
+		{
+			"name": "High Salary Employees",
+			"request": {
+				"method": "GET",
+				"url": {
+					"raw": "http://localhost:8080/employees/high-salary",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"high-salary"
+					]
+				}
+			}
+		},
+		{
+			"name": "Sorted Employees",
+			"request": {
+				"method": "GET",
+				"url": {
+					"raw": "http://localhost:8080/employees/sorted",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"sorted"
+					]
+				}
+			}
+		},
+		{
+			"name": "Update Salary",
+			"request": {
+				"method": "PUT",
+				"url": {
+					"raw": "http://localhost:8080/employees/1?salary=90000",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"1"
+					],
+					"query": [
+						{
+							"key": "salary",
+							"value": "90000"
+						}
+					]
+				}
+			}
+		},
+		{
+			"name": "Delete Employee",
+			"request": {
+				"method": "DELETE",
+				"url": {
+					"raw": "http://localhost:8080/employees/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"employees",
+						"1"
+					]
+				}
+			}
+		}
+	]
+}
